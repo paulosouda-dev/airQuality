@@ -1,0 +1,4 @@
+gestor_ar
+*.o
+relatorio_anomalias.csv
+.DS_Store
